@@ -1,0 +1,16 @@
+{
+  "name": "rag-ai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test:convert-faqs": "npx tsx test-input-documents/convert-faqs-into-key-value-pairs.ts",
+    "test:insert-faqs": "npx tsx test-input-documents/insert-faqs-into-elasticsearch.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0"
+  },
+  "dependencies": {
+    "es-toolkit": "1.43.0",
+    "string-strip-html": "^13.5.3"
+  }
+}
