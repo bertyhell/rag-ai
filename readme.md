@@ -9,7 +9,8 @@ POST http://localhost:3000/store
 ```json
 {
     "id":"doc1",
-    "text":"How to tie your shoes"
+    "title":"How to tie your shoes",
+    "text":"To tie your shoes, first make a knot with the laces. Then create two loops and tie them together in a bow."
 }
 ```
 
@@ -21,6 +22,15 @@ POST http://localhost:3000/find-similar
 {
     "text":"How do i make sure my shoes do not fall off?"
 }
+```
+response:
+```json
+[
+    {
+        "id": "doc1",
+        "title": "How to tie your shoes"
+    }
+]
 ```
 
 ## Delete one doc:

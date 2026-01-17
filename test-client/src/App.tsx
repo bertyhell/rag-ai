@@ -54,13 +54,13 @@ function App() {
     <>
       <header className="header">
         <div className="header-content">
-          <div className="logo">HET ARCHIEF</div>
-          <div className="logo-sub">ONDERWIJS</div>
+          <div className="logo">AI RAG</div>
+          <div className="logo-sub">TEST APP</div>
         </div>
       </header>
 
       <div className="container">
-        <h1>Zoek in veelgestelde vragen</h1>
+        <h1>Search FAQ's</h1>
 
         <div className="search-box">
           <svg className="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -72,10 +72,10 @@ function App() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={handleKeyDown}
-            placeholder="Wat zoek je? Typ hier je zoekterm of thema ..."
+            placeholder="What is your question?"
             disabled={loading}
           />
-          {loading && <span className="loading-indicator">Zoeken...</span>}
+          {loading && <span className="loading-indicator">Search...</span>}
         </div>
 
       {error && <div className="error">{error}</div>}
