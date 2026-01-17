@@ -2,6 +2,8 @@
 
 Text search document using AI embeddings and Elasticsearch through a simple REST API.
 
+![swagger.jpg](swagger.jpg)
+
 ## Store:
 ```
 POST http://localhost:3000/store
