@@ -29,3 +29,6 @@ coverage/
 
 # Claude
 .claude/
+
+# ignore input documents
+test-input-documents
